@@ -21,7 +21,7 @@ func Load() Config {
 		DBPort:     getEnv("DB_PORT", "3306"),
 		DBName:     getEnv("DB_NAME", "crud_db"),
 		DBUser:     getEnv("DB_USER", "crud_user"),
-		DBPassword: getEnv("DB_PASSWORD", ""),
+		DBPassword: getEnv("DB_PASSWORD", "Lambelu!1101"),
 	}
 }
 
